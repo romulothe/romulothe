@@ -1,0 +1,1 @@
+![LeBri, Do Direito aos Dados](banner_lebri_perola.gif)
